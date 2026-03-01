@@ -147,3 +147,4 @@
 | **Fine Tuner**           | 无代码构建AI代理的实验性工具                 | -                                         | -                                         | [Twitter](https://twitter.com/finetuner_ai) |
 | **Lutra AI**             | 面向AI工作流和应用构建的平台                | [官网](https://lutra.ai/)                 | -                                         | [Twitter](https://twitter.com/Lutra_AI) |
 | **Fine**                 | 利用AI代理快速构建软件                      | -                                         | -                                         | [Twitter](https://twitter.com/thisisfinedev) |
+| **OpenPaw**              | 将Claude Code变为个人助手的开源CLI工具，含38项技能（Telegram、Discord、Obsidian等） | -                                         | [GitHub](https://github.com/daxaur/openpaw) | -                     |
